@@ -1,7 +1,6 @@
 import Link from "next/link";
 
-const OLD = "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02";
-const HERO_IMG = `${OLD}/Juniors.webp`;
+const HERO_IMG = "/images/hero.jpg";
 
 export const metadata = {
   title: "You're In! | Kansai Karate Willawong",

@@ -1,8 +1,6 @@
 import ProgramPage from "@/components/ProgramPage";
 import type { Metadata } from "next";
 
-const OLD = "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02";
-
 export const metadata: Metadata = {
   title: "Little Lions Program (Ages 5–7) | Kansai Karate Willawong",
   description: "Karate classes for 5, 6, and 7 year olds in Willawong. Little Lions builds focus, respect, and real karate foundations in a fun, structured environment.",
@@ -24,7 +22,7 @@ export default function LittleLionsPage() {
       <ProgramPage
       name="Little Lions"
       slug="little-lions"
-      heroImg={`${OLD}/Lillionsgoogle.webp`}
+      heroImg="/images/class2.jpg"
       headline="Little Lions Classes at Kansai Karate Willawong set positive pathways for life!"
       subheadline="There's nothing more satisfying than watching your 5–7 year old gain physical and social skills that will benefit them for life."
       introText=""
@@ -57,9 +55,9 @@ export default function LittleLionsPage() {
       ctaHeading="This could be the best thing you've ever done for your child."
       ctaText="Little Lions Classes Build Benefits for Life"
       secondaryImages={[
-        `${OLD}/Lillionsgoogle3.webp`,
-        `${OLD}/lilgoogle4.webp`,
-        `${OLD}/llllllllllll.webp`,
+        "/images/class2.jpg",
+        "/images/class3.jpg",
+        "/images/class4.jpg",
       ]}
     />
     </>

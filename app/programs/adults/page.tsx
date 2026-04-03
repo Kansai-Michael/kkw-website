@@ -1,8 +1,6 @@
 import ProgramPage from "@/components/ProgramPage";
 import type { Metadata } from "next";
 
-const OLD = "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02";
-
 export const metadata: Metadata = {
   title: "Adults & Teens Karate (13+) | Kansai Karate Willawong",
   description: "Karate classes for teens and adults (13+) in Willawong. Teens and adults train together in a supportive, structured environment. Fitness, self-defence, and real karate skills.",
@@ -24,7 +22,7 @@ export default function AdultsPage() {
       <ProgramPage
       name="Adults & Teens Karate"
       slug="adults"
-      heroImg={`${OLD}/adultsgoogle4.webp`}
+      heroImg="/images/class4.jpg"
       headline="Adults & Teens Karate at Kansai Karate Willawong — for real people at any stage of life!"
       subheadline="Teens and adults (13+) train together in a supportive, structured environment. Whether you're looking for fitness, self-defence, or a challenge that actually means something — you'll find it here."
       introText=""
@@ -57,9 +55,9 @@ export default function AdultsPage() {
       ctaHeading="This could be the best thing you've ever done for yourself."
       ctaText="Adults & Teens Classes Build Benefits for Life"
       secondaryImages={[
-        `${OLD}/adultsgoogle4.webp`,
-        `${OLD}/adultgoogle6.webp`,
-        `${OLD}/adultsgoogle4.webp`,
+        "/images/class4.jpg",
+        "/images/class5.jpg",
+        "/images/dojo.jpg",
       ]}
     />
     </>

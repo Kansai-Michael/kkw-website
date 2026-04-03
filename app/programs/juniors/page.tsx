@@ -1,8 +1,6 @@
 import ProgramPage from "@/components/ProgramPage";
 import type { Metadata } from "next";
 
-const OLD = "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02";
-
 export const metadata: Metadata = {
   title: "Juniors Program (Ages 8–12) | Kansai Karate Willawong",
   description: "Karate classes for 8–12 year olds in Willawong. Juniors builds discipline, resilience, and technical karate skills across three levels: Beginner, Intermediate, and Advanced.",
@@ -24,7 +22,7 @@ export default function JuniorsPage() {
       <ProgramPage
       name="Juniors"
       slug="juniors"
-      heroImg={`${OLD}/Juniors.webp`}
+      heroImg="/images/class3.jpg"
       headline="Kansai Karate Willawong Junior Classes set positive pathways for life!"
       subheadline="Martial arts is one of the best possible activities for children. They'll learn real karate skills, but more importantly they'll build the mental and emotional tools they need to conquer challenges at school and beyond."
       introText=""
@@ -57,9 +55,9 @@ export default function JuniorsPage() {
       ctaHeading="This could be the best thing you've ever done for your child."
       ctaText="Junior Classes Build Benefits for Life"
       secondaryImages={[
-        `${OLD}/Juniors.webp`,
-        `${OLD}/Juniors.webp`,
-        `${OLD}/Juniors.webp`,
+        "/images/class3.jpg",
+        "/images/class4.jpg",
+        "/images/class5.jpg",
       ]}
     />
     </>

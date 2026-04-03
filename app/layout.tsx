@@ -43,7 +43,7 @@ const localBusinessSchema = {
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
   ],
   "priceRange": "$$",
-  "image": "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02/KKA-Logo-Trans-background.png",
+  "image": "https://www.kansaikaratewillawong.com.au/images/logo.png",
   "sameAs": [
     "https://www.facebook.com/kansaikaratewillawong",
     "https://www.instagram.com/kansaikaratewillawong"

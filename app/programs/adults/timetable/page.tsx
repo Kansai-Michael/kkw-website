@@ -1,7 +1,6 @@
 import TimetablePage from "@/components/TimetablePage";
 import type { MoreInfoContent } from "@/components/TimetablePage";
 
-const OLD = "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02";
 const BOOKING_URL = "KIHON_BOOKING_CALENDAR_URL";
 
 export const metadata = { title: "Adults & Teens Timetable | Kansai Karate Willawong" };
@@ -34,7 +33,7 @@ const moreInfo: MoreInfoContent = {
       body: "Staying mentally sharp is often the difference in a self-defence situation. The mental benefits of training regularly will spill over into your life outside of class — our students say they feel more aware and connected.",
     },
   ],
-  dividerPhoto: `${OLD}/adultsgoogle2.jpg`,
+  dividerPhoto: "/images/class4.jpg",
   classHeading: "What do members do in Adults & Teens classes?",
   classIntro: "Most people know what the gym is like. There are sweaty machines and too many people. But what is Adults & Teens Karate like?",
   classItems: [
@@ -55,7 +54,7 @@ const moreInfo: MoreInfoContent = {
       body: "Members are often given challenges and drills to complete with partners, teams and groups. This creates an opportunity to learn from and support your fellow students as you all strive to be the best version of yourselves.",
     },
   ],
-  classPhoto: `${OLD}/ADULTS-3.jpg`,
+  classPhoto: "/images/class5.jpg",
   faqs: [
     {
       q: "Can I try it before signing up?",
@@ -80,7 +79,7 @@ export default function AdultsTimetable() {
     <TimetablePage
       name="Adults & Teens Karate"
       slug="adults"
-      heroImg={`${OLD}/adultsgoogle4.webp`}
+      heroImg="/images/class4.jpg"
       headline="Real karate for real people — teens and adults welcome."
       subheadline="Book a FREE First Lesson and find out why our students keep coming back."
       scheduleRows={[

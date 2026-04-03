@@ -1,19 +1,16 @@
 import Link from "next/link";
 
-const OLD = "https://kansaikarategoldcoast.com.au/wp-content/uploads/sites/27/2025/02";
-
-const HERO_IMG = `${OLD}/Juniors.webp`;
-const BADGE_IMG = `${OLD}/KKA-Logo-Trans-background.png`;
-const DOJO_INTERIOR = `${OLD}/IMG_5205-scaled.jpg`;
-const KIDS_PHOTO = `${OLD}/Lillions2.webp`;
-const ADULTS_PHOTO = `${OLD}/adultgoogle6.webp`;
+const HERO_IMG = "/images/hero.jpg";
+const BADGE_IMG = "/images/logo.png";
+const DOJO_INTERIOR = "/images/dojo.jpg";
+const KIDS_PHOTO = "/images/class2.jpg";
 
 const programs = [
   {
     name: "Cubs",
     age: "Ages 3–4",
     href: "/programs/cubs",
-    img: `${OLD}/cub1.webp`,
+    img: "/images/class1.jpg",
     description:
       "From listening skills to taking turns, our Cubs program for ages 3–4 teaches way more than physical skills. Your child will learn to interact in a social setting and build valuable life habits in a safe, fun environment.",
   },
@@ -21,7 +18,7 @@ const programs = [
     name: "Little Lions",
     age: "Ages 5–7",
     href: "/programs/little-lions",
-    img: `${OLD}/Lillionsgoogle.webp`,
+    img: "/images/class2.jpg",
     description:
       "There's nothing more satisfying than watching your 5–7 year old gain physical and social skills that will benefit them for life. Your little one will learn focus, self-confidence and discipline while getting a great workout.",
   },
@@ -29,7 +26,7 @@ const programs = [
     name: "Juniors",
     age: "Ages 8–12",
     href: "/programs/juniors",
-    img: `${OLD}/Juniors.webp`,
+    img: "/images/class3.jpg",
     description:
       "Martial arts is one of the best activities for children. They'll learn real karate technique across three class levels — Beginner, Intermediate, and Advanced — and build the mental and emotional skills to tackle any challenge.",
   },
@@ -37,7 +34,7 @@ const programs = [
     name: "Adults & Teens",
     age: "Ages 13+",
     href: "/programs/adults",
-    img: `${OLD}/adultsgoogle4.webp`,
+    img: "/images/class4.jpg",
     description:
       "Teens and adults train together in a supportive, structured environment. Whether you're looking for fitness, self-defence, or a challenge that means something — our classes are designed for real people at any stage of life.",
   },
