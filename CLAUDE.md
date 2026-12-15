@@ -109,4 +109,3 @@ Tuesday = Group Privates only (times TBA). No regular classes on Tuesday.
 - Gold Coast (Upper Coomera): https://kansaikarategoldcoast.com.au
 - Sumner Park / Springfield / Moggill: https://www.kansaikarate.com.au
 - Tarragindi: https://kansaikaratetarragindi.com.au
-- Clayfield: https://www.karateclayfield.com

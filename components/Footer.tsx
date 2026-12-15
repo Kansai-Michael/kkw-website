@@ -6,7 +6,6 @@ const locations = [
   { name: "Gold Coast (Upper Coomera)", href: "https://kansaikarategoldcoast.com.au" },
   { name: "Sumner Park / Springfield / Moggill", href: "https://www.kansaikarate.com.au" },
   { name: "Tarragindi", href: "https://kansaikaratetarragindi.com.au" },
-  { name: "Clayfield", href: "https://www.karateclayfield.com" },
 ];
 
 export default function Footer() {
